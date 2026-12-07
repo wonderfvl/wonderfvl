@@ -1,10 +1,6 @@
 <p align="left">
   <a href="https://docs.microsoft.com/en-us/dotnet/csharp/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/csharp-colored.svg" alt="C#" title="C#" width="36" height="36" /></a>
   <a href="https://git-scm.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/git-colored.svg" alt="Git" title="Git" width="36" height="36" /></a>
-  <a href="https://cppreference.com" target="_blank" rel="noreferrer"><img src="https://githubusercontent.com" alt="C" title="C" width="36" height="36" /></a>
-  <a href="https://github.com" target="_blank" rel="noreferrer"><img src="https://githubusercontent.com" alt="dnSpy" title="dnSpy" width="36" height="36" /></a>
-  <a href="https://ghidra-sre.org" target="_blank" rel="noreferrer"><img src="https://wikimedia.org" alt="Ghidra" title="Ghidra" width="36" height="36" /></a>
-  <a href="https://github.com" target="_blank" rel="noreferrer"><img src="https://githubusercontent.com" alt=".NET Reactor Slayer" title=".NET Reactor Slayer" width="36" height="36" /></a>
   <a href="https://www.gnu.org/software/bash/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/gnubash-colored.svg" alt="GNU Bash" title="GNU Bash" width="36" height="36" /></a>
   <a href="https://code.visualstudio.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/visualstudiocode-colored.svg" alt="VS Code" title="VS Code" width="36" height="36" /></a>
   <a href="https://www.postgresql.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/postgresql-colored.svg" alt="PostgreSQL" title="PostgreSQL" width="36" height="36" /></a>
